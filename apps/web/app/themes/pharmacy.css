@@ -1,0 +1,91 @@
+/* Pharmacy palette (Medical Green action, blue structure), from the former counter app. */
+:root:has(.console-pharmacy) {
+  --background: hsl(225 100% 99%);
+  --foreground: hsl(212 63% 12%);
+  --card: hsl(0 0% 100%);
+  --card-foreground: hsl(212 63% 12%);
+  --primary: hsl(160 100% 21%);
+  --primary-foreground: hsl(0 0% 100%);
+  --primary-bright: hsl(160 84% 39%);
+  --primary-container: hsl(157 100% 90%);
+  --primary-container-foreground: hsl(162 100% 13%);
+  --secondary: hsl(220 100% 96%);
+  --secondary-foreground: hsl(212 63% 12%);
+  --structure: hsl(214 100% 38%);
+  --structure-foreground: hsl(0 0% 100%);
+  --structure-container: hsl(220 100% 92%);
+  --structure-container-foreground: hsl(214 100% 24%);
+  --muted: hsl(220 100% 97%);
+  --muted-foreground: hsl(155 10% 39%);
+  --accent: hsl(214 100% 94%);
+  --accent-foreground: hsl(214 100% 24%);
+  --destructive: hsl(0 75% 42%);
+  --destructive-foreground: hsl(0 0% 100%);
+  --destructive-container: hsl(6 100% 92%);
+  --destructive-container-foreground: hsl(357 100% 29%);
+  --success: hsl(160 100% 21%);
+  --success-foreground: hsl(0 0% 100%);
+  --success-container: hsl(157 100% 90%);
+  --success-container-foreground: hsl(162 100% 13%);
+  --warning: hsl(33 100% 27%);
+  --warning-foreground: hsl(0 0% 100%);
+  --warning-container: hsl(37 100% 86%);
+  --warning-container-foreground: hsl(34 100% 21%);
+  --border: hsl(213 40% 88%);
+  --input: hsl(213 40% 88%);
+  --ring: hsl(160 100% 21%);
+
+  /* Shared console tokens, pointed at the pharmacy palette. */
+  --popover: var(--card);
+  --popover-foreground: var(--card-foreground);
+  --surface: var(--background);
+  --surface-container-lowest: var(--card);
+  --surface-container-low: var(--muted);
+  --surface-container: var(--muted);
+  --surface-container-high: var(--accent);
+  --on-surface: var(--foreground);
+  --on-surface-variant: var(--muted-foreground);
+  --outline-variant: var(--border);
+  --primary-fixed-dim: var(--primary-bright);
+  --on-success-container: var(--success-container-foreground);
+  --on-warning-container: var(--warning-container-foreground);
+  --on-error-container: var(--destructive-container-foreground);
+  --error-container: var(--destructive-container);
+}
+
+:root.dark:has(.console-pharmacy) {
+  --background: hsl(212 40% 8%);
+  --foreground: hsl(220 100% 96%);
+  --card: hsl(212 34% 12%);
+  --card-foreground: hsl(220 100% 96%);
+  --primary: hsl(157 70% 59%);
+  --primary-foreground: hsl(162 100% 7%);
+  --primary-bright: hsl(157 84% 68%);
+  --primary-container: hsl(162 100% 16%);
+  --primary-container-foreground: hsl(157 100% 90%);
+  --secondary: hsl(214 22% 20%);
+  --secondary-foreground: hsl(220 100% 96%);
+  --structure: hsl(218 100% 79%);
+  --structure-foreground: hsl(214 100% 13%);
+  --structure-container: hsl(214 100% 24%);
+  --structure-container-foreground: hsl(220 100% 92%);
+  --muted: hsl(214 22% 18%);
+  --muted-foreground: hsl(213 20% 70%);
+  --accent: hsl(214 45% 22%);
+  --accent-foreground: hsl(218 100% 85%);
+  --destructive: hsl(6 100% 84%);
+  --destructive-foreground: hsl(357 100% 18%);
+  --destructive-container: hsl(357 100% 29%);
+  --destructive-container-foreground: hsl(6 100% 92%);
+  --success: hsl(157 70% 59%);
+  --success-foreground: hsl(162 100% 7%);
+  --success-container: hsl(162 100% 16%);
+  --success-container-foreground: hsl(157 100% 90%);
+  --warning: hsl(37 100% 68%);
+  --warning-foreground: hsl(34 100% 12%);
+  --warning-container: hsl(34 100% 21%);
+  --warning-container-foreground: hsl(37 100% 86%);
+  --border: hsl(214 20% 24%);
+  --input: hsl(214 20% 24%);
+  --ring: hsl(157 70% 59%);
+}

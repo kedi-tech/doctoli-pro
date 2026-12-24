@@ -1,0 +1,135 @@
+/* ops palette, from the former ops console. Active while a .console-ops element is on the page. */
+:root:has(.console-ops) {
+  --surface: #f6fafe;
+  --surface-dim: #d6dae0;
+  --surface-bright: #f6fafe;
+  --surface-container-lowest: #ffffff;
+  --surface-container-low: #f0f4f8;
+  --surface-container: #eaeef3;
+  --surface-container-high: #e4e9ee;
+  --surface-container-highest: #dee3e8;
+  --surface-variant: #dde3ea;
+  --on-surface: #171c20;
+  --on-surface-variant: #41484d;
+  --inverse-surface: #2c3135;
+  --inverse-on-surface: #eef1f5;
+  --outline: #71787e;
+  --outline-variant: #c1c7ce;
+
+  /* The ops cyan. Distinct from the clinic's indigo action blue at a glance,
+     and far enough from the success green that a chip is legible even before
+     you read its label. */
+  --primary: #00658f;
+  --primary-foreground: #ffffff;
+  --primary-strong: #004c6d;
+  --primary-fixed: #c7e7ff;
+  --primary-fixed-dim: #86cfff;
+  --on-primary-fixed: #001e2f;
+  --on-primary-fixed-variant: #004c6d;
+
+  --tertiary: #4f5b92;
+  --tertiary-fixed: #dee0ff;
+  --on-tertiary-fixed: #08164b;
+  --secondary-fixed: #d3e5f5;
+  --on-secondary-fixed: #0c1d29;
+
+  /* Semantic states, identical to the clinic console's. These are not a
+     per-app style choice: an agent reading a red chip here and a red chip in
+     the clinic must be reading the same severity. */
+  --destructive: #ba1a1a;
+  --error-container: #ffdad6;
+  --on-error-container: #93000a;
+  --success: #006c49;
+  --success-foreground: #ffffff;
+  --success-container: #c3f0d8;
+  --on-success-container: #00432b;
+  --warning: #8a5300;
+  --warning-foreground: #ffffff;
+  --warning-container: #ffddb6;
+  --on-warning-container: #5b3600;
+
+  --background: var(--surface);
+  --foreground: var(--on-surface);
+  --card: var(--surface-container-lowest);
+  --card-foreground: var(--on-surface);
+  --popover: var(--surface-container-lowest);
+  --popover-foreground: var(--on-surface);
+  --secondary: var(--surface-container);
+  --secondary-foreground: var(--on-surface);
+  --muted: var(--surface-container-low);
+  --muted-foreground: #5a6167;
+  --accent: var(--surface-container-high);
+  --accent-foreground: var(--on-primary-fixed-variant);
+  --border: var(--outline-variant);
+  --input: var(--outline-variant);
+  --ring: var(--primary);
+
+  --sidebar: var(--surface-container-lowest);
+  --sidebar-foreground: var(--on-surface);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: var(--surface-container);
+  --sidebar-accent-foreground: var(--on-surface);
+  --sidebar-border: var(--outline-variant);
+  --sidebar-ring: var(--primary);
+
+  --chart-1: #00658f;
+  --chart-2: #86cfff;
+  --chart-3: #dde3ea;
+  --chart-4: #71787e;
+  --chart-5: #4f5b92;
+
+  --radius: 0.5rem;
+}
+
+:root.dark:has(.console-ops) {
+  --surface: #0f1417;
+  --surface-dim: #0f1417;
+  --surface-bright: #353a3e;
+  --surface-container-lowest: #0a0f12;
+  --surface-container-low: #171c20;
+  --surface-container: #1b2024;
+  --surface-container-high: #262b2e;
+  --surface-container-highest: #303539;
+  --surface-variant: #41484d;
+  --on-surface: #dfe3e7;
+  --on-surface-variant: #c1c7ce;
+  --inverse-surface: #dfe3e7;
+  --inverse-on-surface: #2c3135;
+  --outline: #8b9198;
+  --outline-variant: #41484d;
+
+  --primary: #86cfff;
+  --primary-foreground: #00344c;
+  --primary-strong: #c7e7ff;
+  --primary-fixed: #004c6d;
+  --primary-fixed-dim: #00658f;
+  --on-primary-fixed: #c7e7ff;
+  --on-primary-fixed-variant: #86cfff;
+
+  --tertiary: #bbc3ff;
+  --tertiary-fixed: #374478;
+  --on-tertiary-fixed: #dee0ff;
+  --secondary-fixed: #33484f;
+  --on-secondary-fixed: #d3e5f5;
+
+  --destructive: #ffb4ab;
+  --error-container: #93000a;
+  --on-error-container: #ffdad6;
+  --success: #4edea3;
+  --success-foreground: #00341f;
+  --success-container: #00543a;
+  --on-success-container: #6ffbbe;
+  --warning: #ffb95c;
+  --warning-foreground: #422a00;
+  --warning-container: #663f00;
+  --on-warning-container: #ffddb6;
+
+  --muted-foreground: #a3aab1;
+  --accent: var(--surface-container-high);
+  --accent-foreground: var(--primary);
+
+  --sidebar: var(--surface-container-lowest);
+  --sidebar-accent: var(--surface-container-high);
+  --sidebar-accent-foreground: var(--on-surface);
+}
